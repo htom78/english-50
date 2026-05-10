@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#2C5F7F"/>
+  <text x="256" y="296" text-anchor="middle"
+        font-family="'Cabinet Grotesk','Geist','Inter',-apple-system,sans-serif"
+        font-size="180" font-weight="700" fill="#FFFFFF" letter-spacing="-6">EN</text>
+  <text x="256" y="406" text-anchor="middle"
+        font-family="'JetBrains Mono','IBM Plex Mono',monospace"
+        font-size="58" font-weight="500" fill="#FFFFFF" opacity="0.65" letter-spacing="2">50</text>
+</svg>
